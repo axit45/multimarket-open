@@ -8,7 +8,7 @@ from multimarket_open.core import parse, bubble_traits, frag_rows, num, fresh, c
 
 ROOT = Path(__file__).resolve().parents[1]
 AS_OF = "2026-12-31T12:15:00Z"
-NOW = int(dt.datetime.fromisoformat(AS_OF).timestamp())
+NOW = int(dt.datetime.fromisoformat(AS_OF.replace('Z', '+00:00')).timestamp())
 
 
 class ToolkitTests(unittest.TestCase):
