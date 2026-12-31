@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 270" role="img" aria-labelledby="title desc">
+<title id="title">MultiMarket Open</title><desc id="desc">Read-only marketplace data toolkit</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#081525"/><stop offset="1" stop-color="#103440"/></linearGradient><linearGradient id="a" x2="1" y2="1"><stop stop-color="#39e0c3"/><stop offset="1" stop-color="#6ba6ff"/></linearGradient><pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#90c3d6" stroke-opacity=".09"/></pattern></defs>
+<rect width="1200" height="270" rx="26" fill="url(#bg)"/><rect width="1200" height="270" rx="26" fill="url(#grid)"/>
+<g transform="translate(63 67)"><rect width="128" height="128" rx="30" fill="#122f43" stroke="#39e0c3" stroke-width="2"/><path d="M29 91V38l35 35 35-35v53" fill="none" stroke="url(#a)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><circle cx="64" cy="73" r="7" fill="#eafffc"/></g>
+<text x="225" y="115" fill="#fff" font-family="system-ui,Arial,sans-serif" font-size="54" font-weight="730" letter-spacing="-2">MultiMarket<tspan fill="#52e2d0"> Open</tspan></text>
+<text x="228" y="165" fill="#b9d1db" font-family="system-ui,Arial,sans-serif" font-size="25">Marketplace snapshots · Transparent analytics</text>
+<text x="229" y="202" fill="#8ed8cc" font-family="system-ui,Arial,sans-serif" font-size="16" letter-spacing="2">PYTHON  /  LOCAL DATA  /  OPEN SOURCE</text>
+<g fill="none" stroke="url(#a)" opacity=".55" stroke-width="3"><path d="M940 195l46-43 42 17 42-67 32 19 53-63"/><circle cx="986" cy="152" r="5" fill="#52e2d0"/><circle cx="1070" cy="102" r="5" fill="#52e2d0"/><circle cx="1155" cy="58" r="5" fill="#52e2d0"/></g>
+<path d="M926 218h240" stroke="#6ba6ff" stroke-opacity=".3" stroke-dasharray="4 7"/>
+</svg>
