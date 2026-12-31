@@ -1,0 +1,8 @@
+[
+  {"collection":"demo-calendar","market":"example-a","model":"standard","backdrop":"green","symbol":"moon","serial":1,"kind":"sale","price":"8.1","currency":"TON","at":"2026-12-30T12:00:00Z"},
+  {"collection":"demo-calendar","market":"example-a","model":"standard","backdrop":"green","symbol":"moon","serial":2,"kind":"sale","price":"8.4","currency":"TON","at":"2026-12-30T13:00:00Z"},
+  {"collection":"demo-calendar","market":"example-a","model":"standard","backdrop":"green","symbol":"moon","serial":3,"kind":"sale","price":"9.0","currency":"TON","at":"2026-12-31T09:00:00Z"},
+  {"collection":"demo-calendar","market":"example-a","model":"standard","backdrop":"green","symbol":"moon","serial":4,"kind":"ask","price":"8.0","currency":"TON","at":"2026-12-31T12:00:00Z"},
+  {"collection":"demo-calendar","market":"example-a","model":"standard","backdrop":"green","symbol":"moon","serial":5,"kind":"ask","price":"7.2","currency":"TON","at":"2026-12-30T11:00:00Z"},
+  {"collection":"demo-calendar","market":"example-b","model":"standard","backdrop":"green","symbol":"moon","serial":6,"kind":"sale","price":"10","currency":"TON","at":"2026-12-31T10:00:00Z"}
+]

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.egg-info/
+.env
+*.db
+*.sqlite*
+settings.json
+drive_sync.json
+reports/
